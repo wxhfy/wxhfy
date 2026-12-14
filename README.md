@@ -54,11 +54,11 @@
 
 ## 🚀 Selected Projects
 
-### 🐺 [AI Werewolf](https://github.com/wxhfy/AIwerewolf)
+### 🐺 [AI Werewolf · 月隐村](https://github.com/wxhfy/AIwerewolf)
 
-A multi-agent Werewolf game and evaluation system built around a Python backend. It combines a rules engine, role-based Cognitive Agents, strict information isolation, WebSocket interaction, post-game decision scoring, structured reviews, and strategy knowledge feedback.
+Play a seat at a Werewolf table or watch AI agents debate, vote, and bluff. Replay a round to see what each player knew and how their actions shaped the outcome.
 
-**Backend focus:** FastAPI, PostgreSQL, SQLAlchemy, WebSocket, state-machine driven game flow, `GameState → PlayerView` projections, decision audit trails, Track B evaluation, and Track C strategy retrieval.
+**Backend focus:** FastAPI, PostgreSQL, SQLAlchemy, REST commands, server-sent events (SSE), role-specific player views, decision scoring (Track B), and strategy retrieval (Track C).
 
 ### 🧰 [OpenClaw Auto Skills](https://github.com/wxhfy/openclaw-auto-skills)
 

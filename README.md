@@ -10,7 +10,7 @@
 
 我想把牌局倒回 5 号投票的那一刻。1 号究竟说了什么，5 号又凭什么信他？为了解答这类问题，我在模型对局的后端用 PostgreSQL 记录每次决策和玩家当时能看到的线索，方便复盘时逐条核对。
 
-[玩一局单机版](https://wxhfy.github.io/AIwerewolf/) · [看 45 秒实机演示](https://wxhfy.github.io/AIwerewolf/demo/?film=council) · [评分与跨局学习](https://github.com/wxhfy/AIwerewolf/blob/main/docs/architecture/track-b-c.md)
+[单机试玩](https://wxhfy.github.io/AIwerewolf/) · [45 秒演示](https://wxhfy.github.io/AIwerewolf/demo/?film=council) · [复盘设计](https://github.com/wxhfy/AIwerewolf/blob/main/docs/architecture/track-b-c.md)
 
 ### 还写过两个小工具
 
